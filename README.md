@@ -15,7 +15,9 @@ flowchart TD
 
 ## Start in GitHub
 
-Open **Actions → Guardrails**. **S3 policy gate** runs four flag checks and a fifth check that requires a block resource on each bucket. For example, `CKV_AWS_54` identifies `block_public_policy = false`. **Terraform and remediation tests** validates the Terraform and replays the handler with a simulated S3 response. Neither job has AWS credentials. The scanner uses its bundled rules in a container with networking disabled.
+Open the [one-line pull request exercise](https://github.com/baumanrdmbc/aws-security-guardrails/pull/2). Its first commit changes one setting on the sandbox bucket. Compare the [initial check run](https://github.com/baumanrdmbc/aws-security-guardrails/actions/runs/46990950854) with the checks on the corrected commit.
+
+For subsequent changes, open **Actions → Guardrails**. **S3 policy gate** runs four flag checks and a fifth check that requires a block resource on each bucket. For example, `CKV_AWS_54` identifies `block_public_policy = false`. **Terraform and remediation tests** validates the Terraform and replays the handler with a simulated S3 response. Neither job has AWS credentials. The scanner uses its bundled rules in a container with networking disabled.
 
 ## Replay the incident on your computer
 
