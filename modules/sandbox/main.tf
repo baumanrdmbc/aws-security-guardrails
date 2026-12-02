@@ -7,7 +7,7 @@ resource "aws_s3_bucket_public_access_block" "sandbox" {
   bucket                  = aws_s3_bucket.sandbox.id
   block_public_acls       = true
   ignore_public_acls      = true
-  block_public_policy     = true
+  block_public_policy     = false
   restrict_public_buckets = true
 }
 resource "aws_s3_bucket_ownership_controls" "sandbox" {
