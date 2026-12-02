@@ -1,0 +1,22 @@
+{
+  "version": "0",
+  "id": "11111111-2222-4333-8444-555555555555",
+  "detail-type": "Config Rules Compliance Change",
+  "source": "aws.config",
+  "account": "123456789012",
+  "time": "2026-12-02T12:00:00Z",
+  "region": "us-east-2",
+  "resources": [],
+  "detail": {
+    "messageType": "ComplianceChangeNotification",
+    "configRuleName": "lab-s3-guardrail",
+    "resourceType": "AWS::S3::Bucket",
+    "resourceId": "aj-guardrail-demo-123456789012-us-east-2",
+    "newEvaluationResult": {
+      "complianceType": "NON_COMPLIANT"
+    },
+    "oldEvaluationResult": {
+      "complianceType": "COMPLIANT"
+    }
+  }
+}
